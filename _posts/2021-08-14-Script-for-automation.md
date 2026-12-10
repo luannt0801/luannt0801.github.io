@@ -223,3 +223,66 @@ poetry export --only main -f requirements.txt --without-hashes -o requirements.t
 ```
 
 Lưu ý: Lệnh trên yêu cầu Poetry Export Plugin nếu phiên bản Poetry đang sử dụng chưa tích hợp sẵn chức năng export.
+
+## 3. Các shortcut trong VS Code
+
+![](assets/imgs_post/Pasted%20image%2020261210234407.png)
+
+| Phím tắt           | Chức năng                |
+| ------------------ | ------------------------ |
+| `Ctrl + Shift + P` | Mở Command Palette       |
+| `Ctrl + P`         | Tìm và mở file nhanh     |
+| `Ctrl + B`         | Ẩn/hiện Sidebar          |
+| `Ctrl + J`         | Ẩn/hiện Panel            |
+| `` Ctrl + ` ``     | Mở/đóng Terminal         |
+| `Ctrl + Shift + E` | Mở Explorer              |
+| `Ctrl + Shift + F` | Tìm kiếm toàn bộ project |
+| `Ctrl + Shift + G` | Mở Git Source Control    |
+| `Ctrl + Shift + X` | Mở Extensions            |
+
+### **Chỉnh sửa code**
+
+| Phím tắt            | Chức năng                    |
+| ------------------- | ---------------------------- |
+| `Ctrl + /`          | Comment/uncomment            |
+| `Alt + ↑/↓`         | Di chuyển dòng code          |
+| `Shift + Alt + ↑/↓` | Nhân bản dòng code           |
+| `Ctrl + Shift + K`  | Xóa dòng                     |
+| `Ctrl + D`          | Chọn từ trùng khớp tiếp theo |
+| `Ctrl + Shift + L`  | Chọn tất cả từ trùng khớp    |
+| `Alt + Click`       | Tạo nhiều con trỏ            |
+| `Shift + Alt + F`   | Format code                  |
+| `Ctrl + Space`      | Gợi ý code                   |
+| `Ctrl + F`          | Tìm kiếm                     |
+| `Ctrl + H`          | Tìm kiếm và thay thế         |
+
+### **Điều hướng và đọc code**
+
+| Phím tắt           | Chức năng                     |
+| ------------------ | ----------------------------- |
+| `F12`              | Đi tới định nghĩa hàm/biến    |
+| `Alt + F12`        | Xem nhanh định nghĩa          |
+| `Shift + F12`      | Tìm các vị trí tham chiếu     |
+| `F2`               | Đổi tên biến/hàm đồng bộ      |
+| `Ctrl + Shift + O` | Tìm hàm/class trong file      |
+| `Ctrl + T`         | Tìm symbol trong project      |
+| `Ctrl + G`         | Đi tới dòng cụ thể            |
+| `Alt + ←/→`        | Quay lại/tiến tới vị trí code |
+| `Ctrl + \`         | Chia đôi Editor               |
+| `Ctrl + Tab`       | Chuyển đổi tab                |
+
+### **Chạy và debug**
+
+| Phím tắt      | Chức năng        |
+| ------------- | ---------------- |
+| `F5`          | Start Debugging  |
+| `Ctrl + F5`   | Chạy không debug |
+| `Shift + F5`  | Dừng debug       |
+| `F9`          | Đặt breakpoint   |
+| `F10`         | Step Over        |
+| `F11`         | Step Into        |
+| `Shift + F11` | Step Out         |
+
+**Tài liệu chính thức:** [VS Code Keyboard Shortcuts – Windows (PDF)](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf?utm_source=chatgpt.com)
+
+Các phím trên là cấu hình mặc định của VS Code trên Windows, có thể khác nếu bạn đã cài extension thay đổi keybinding.
