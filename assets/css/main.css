@@ -190,12 +190,6 @@ img {
     background: var(--bg-soft);
 }
 
-.site-nav__link[aria-current="page"] {
-    color: var(--text);
-    background: var(--bg-soft);
-    cursor: default;
-}
-
 .site-nav__link .fa-chevron-down {
     font-size: 10px;
 }
