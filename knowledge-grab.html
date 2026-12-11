@@ -6,7 +6,9 @@ body_class: page page--knowledge-grab-index
 ---
 <section class="feed kg-index">
     <h1 class="page-title">Knowledge Grab</h1>
-    <p class="kg-intro">Nơi lưu lại các buổi trao đổi kiến thức — anh em đóng vai "shipper", ship kiến thức cho nhau qua slide, ảnh và ghi chú.</p>
+    <p class="kg-intro">Nơi anh em cùng trở thành những “shipper” kiến thức, chia sẻ những điều hay, trao đổi kinh
+        nghiệm và cập nhật các xu hướng công nghệ mới. Mỗi buổi chia sẻ là một chuyến giao hàng tri thức, giúp cả team
+        cùng học hỏi và phát triển.</p>
 
     {% assign sessions = site.knowledge_grab | sort: "date" | reverse %}
     {% if sessions.size > 0 %}
