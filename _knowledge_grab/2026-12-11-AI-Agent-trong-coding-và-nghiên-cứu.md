@@ -3,15 +3,14 @@ layout: knowledge_grab
 title: "Buổi 1: Ứng dụng AI Agent trong coding và nghiên cứu"
 date: 2026-12-11
 shipper:
-  name: "Nguyễn Thành Luân - Nguyễn Duy Vũ - Nguyễn Tuấn Hào"
+  name: "Wombat Team"
   avatar: /assets/faceid/chan.jpeg
 tags: [ai, programming, agent]
 summary: "Thảo luận về cách sử dụng AI Agent trong việc nghiên cứu như coding thử nghiệm các thuật toán và triển khai thực tế."
 slides: []
 # slides:
 #   - /assets/knowledge_grab/2026-12-11-mau-buoi-trao-doi/slide1.png
-images: []
-# images:
+images:
   - /assets/knowledge_grab/ai-coding.jpeg
 related_post: # /2026/12/11/ten-bai-viet-day-du/ (bỏ trống nếu không có)
 ---
