@@ -1,0 +1,66 @@
+---
+layout: default
+body_class: page page--knowledge-grab
+---
+<article class="post kg-detail">
+    <header class="post-header">
+        <h1 class="post-header__title">{{ page.title | default: "Untitled" }}</h1>
+        {% if page.summary and page.summary != "" %}
+        <p class="post-header__subtitle">{{ page.summary }}</p>
+        {% endif %}
+
+        <div class="byline">
+            {% if page.shipper.avatar %}
+            <img class="byline__avatar" src="{{ page.shipper.avatar | relative_url }}" alt="{{ page.shipper.name | default: 'Shipper' }}">
+            {% else %}
+            <img class="byline__avatar" src="{{ '/assets/imgs/Dudu.jpeg' | relative_url }}" alt="{{ page.shipper.name | default: 'Shipper' }}">
+            {% endif %}
+            <div>
+                <div class="byline__author">{{ page.shipper.name | default: "Ẩn danh" }}<span class="kg-shipper-badge">Shipper</span></div>
+                <div class="meta">
+                    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time>
+                    {% if page.tags.size > 0 %}
+                    <span class="meta__sep"></span>
+                    {% for tag in page.tags %}<span class="tag">#{{ tag }}</span>{% endfor %}
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </header>
+
+    {% if page.slides.size > 0 %}
+    <section class="kg-gallery">
+        <h2 class="kg-gallery__heading">Slide</h2>
+        <div class="kg-gallery__grid">
+            {% for slide in page.slides %}
+            <a href="{{ slide | relative_url }}" target="_blank" rel="noopener">
+                <img src="{{ slide | relative_url }}" alt="Slide buổi trao đổi" loading="lazy">
+            </a>
+            {% endfor %}
+        </div>
+    </section>
+    {% endif %}
+
+    {% if page.images.size > 0 %}
+    <section class="kg-gallery">
+        <h2 class="kg-gallery__heading">Hình ảnh</h2>
+        <div class="kg-gallery__grid">
+            {% for img in page.images %}
+            <a href="{{ img | relative_url }}" target="_blank" rel="noopener">
+                <img src="{{ img | relative_url }}" alt="Ảnh buổi trao đổi" loading="lazy">
+            </a>
+            {% endfor %}
+        </div>
+    </section>
+    {% endif %}
+
+    <div class="prose post-content">
+        {{ content }}
+    </div>
+
+    {% if page.related_post and page.related_post != "" %}
+    <p class="kg-related-link"><a href="{{ page.related_post }}">Đọc bài viết đầy đủ →</a></p>
+    {% endif %}
+
+    <p class="kg-back"><a href="{{ '/knowledge-grab/' | relative_url }}">← Quay lại Knowledge Grab</a></p>
+</article>

@@ -1,0 +1,21 @@
+---
+layout: default
+title: Knowledge Grab
+permalink: /knowledge-grab/
+body_class: page page--knowledge-grab-index
+---
+<section class="feed kg-index">
+    <h1 class="page-title">Knowledge Grab</h1>
+    <p class="kg-intro">Nơi lưu lại các buổi trao đổi kiến thức — anh em đóng vai "shipper", ship kiến thức cho nhau qua slide, ảnh và ghi chú.</p>
+
+    {% assign sessions = site.knowledge_grab | sort: "date" | reverse %}
+    {% if sessions.size > 0 %}
+    <div class="kg-grid">
+        {% for session in sessions %}
+        {% include knowledge-grab-card.html session=session %}
+        {% endfor %}
+    </div>
+    {% else %}
+    <p class="empty-state">Chưa có buổi trao đổi nào được ghi lại.</p>
+    {% endif %}
+</section>

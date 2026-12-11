@@ -1,0 +1,30 @@
+{% assign s = include.session %}
+{% assign thumb = s.images | first %}
+{% unless thumb %}{% assign thumb = s.slides | first %}{% endunless %}
+<a class="kg-card" href="{{ s.url | relative_url }}">
+    {% if thumb %}
+    <img class="kg-card__thumb" src="{{ thumb | relative_url }}" alt="" loading="lazy">
+    {% endif %}
+    <div class="kg-card__body">
+        <h2 class="kg-card__title">{{ s.title | default: "Untitled" }}</h2>
+        <p class="kg-card__summary">
+            {%- if s.summary and s.summary != "" -%}
+            {{ s.summary }}
+            {%- else -%}
+            {{ s.content | strip_html | truncatewords: 24 }}
+            {%- endif -%}
+        </p>
+        <div class="meta">
+            <time datetime="{{ s.date | date_to_xmlschema }}">{{ s.date | date: "%b %-d, %Y" }}</time>
+            {% if s.shipper.name %}
+            <span class="meta__sep"></span>
+            <span>Shipper: {{ s.shipper.name }}</span>
+            {% endif %}
+        </div>
+        {% if s.tags.size > 0 %}
+        <div class="kg-card__tags">
+            {% for tag in s.tags %}<span class="tag">#{{ tag }}</span>{% endfor %}
+        </div>
+        {% endif %}
+    </div>
+</a>

@@ -23,6 +23,9 @@
 <!-- ?v= changes on every build so browsers never keep a stale stylesheet -->
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <link rel="stylesheet" href="{{ '/assets/css/syntax.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{% if page.layout == 'knowledge_grab' or page.body_class contains 'knowledge-grab' %}
+<link rel="stylesheet" href="{{ '/assets/css/knowledge_grab.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{% endif %}
 
 <!-- MathJax for $...$ and $$...$$ -->
 <script>

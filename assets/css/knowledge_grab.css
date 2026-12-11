@@ -1,0 +1,140 @@
+/* ==========================================================================
+   Knowledge Grab — only loaded on knowledge-grab pages, reuses tokens
+   and .post/.byline/.tag/.meta/.feed classes from main.css.
+   ========================================================================== */
+
+.kg-intro {
+    max-width: var(--measure);
+    margin: 0 auto 32px;
+    color: var(--text-muted);
+    font-family: var(--font-serif);
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.kg-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+    max-width: var(--page);
+    margin: 0 auto;
+}
+
+.kg-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--text);
+    box-shadow: var(--shadow);
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.kg-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+}
+
+.kg-card__thumb {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.kg-card__body {
+    padding: 16px;
+}
+
+.kg-card__title {
+    margin: 0 0 6px;
+    font-family: var(--font-serif);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.kg-card__summary {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: var(--text-muted);
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.kg-card__tags {
+    margin-top: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.kg-shipper-badge {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 1px 8px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    vertical-align: middle;
+}
+
+.kg-gallery {
+    max-width: var(--measure);
+    margin: 0 auto 24px;
+}
+
+.kg-gallery__heading {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin: 0 0 10px;
+}
+
+.kg-gallery__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 10px;
+}
+
+.kg-gallery__grid img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+}
+
+.kg-related-link {
+    margin-top: 24px;
+}
+
+.kg-related-link a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.kg-back {
+    margin-top: 32px;
+}
+
+.kg-back a {
+    color: var(--text-muted);
+    text-decoration: none;
+}
+
+.kg-back a:hover {
+    color: var(--accent);
+}
