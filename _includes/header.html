@@ -12,7 +12,7 @@
 
         {% if page.url contains '/knowledge-grab' %}
         <nav class="site-nav" aria-label="Knowledge Grab">
-            <a href="{{ '/' | relative_url }}" class="site-nav__link">← Blog</a>
+            <!-- <a href="{{ '/' | relative_url }}" class="site-nav__link">← Blog</a> -->
             <span class="site-nav__link" aria-current="page">Knowledge Grab</span>
 
             <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
@@ -24,7 +24,8 @@
             <a href="{{ '/' | relative_url }}" class="site-nav__link">Home</a>
 
             <details class="nav-dropdown">
-                <summary class="site-nav__link">Categories <i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+                <summary class="site-nav__link">Categories <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                </summary>
                 <ul class="nav-dropdown__menu">
                     {% assign total_posts = site.posts | size %}
                     {% assign counted_posts = 0 %}
@@ -41,7 +42,8 @@
                     {% endfor %}
                     {% assign etc_count = total_posts | minus: counted_posts %}
                     {% if etc_count > 0 %}
-                    <li><a href="{{ '/categories/etc/' | relative_url }}">etc. <span class="count">{{ etc_count }}</span></a></li>
+                    <li><a href="{{ '/categories/etc/' | relative_url }}">etc. <span class="count">{{ etc_count
+                                }}</span></a></li>
                     {% endif %}
                 </ul>
             </details>
