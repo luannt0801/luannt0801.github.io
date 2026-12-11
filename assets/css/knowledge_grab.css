@@ -103,15 +103,15 @@
 }
 
 .kg-gallery__grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
-    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
 }
 
 .kg-gallery__grid img {
+    display: block;
     width: 100%;
-    height: 110px;
-    object-fit: cover;
+    height: auto;
     border-radius: 6px;
     border: 1px solid var(--border);
 }
